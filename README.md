@@ -16,8 +16,8 @@
 ## creamos el proyecto
  !['creamos el proyecto'](./docs/a3.png)
 
-##  creamos la app pacientes 
-![' creamos la app pacientes'](./docs/a4.png)
+##  creamos la base de datos 
+![' creamos la base de datos '](./docs/a4.png)
 
 ## creamos la app pacientes 
 ![' creamos la app pacientes'](./docs/a5.png)
@@ -26,8 +26,35 @@
 !['registramos la app'](./docs/a6.png)
 
 
+## levantamos el proyecto 
+!['levantamos el proyecto '](./docs/a6.5.png)
+
 ## creamos modelos
 !['creamos modelos'](./docs/a7.png)
 
 ## administrador de entidades 
-!['creamos modelos'](./docs/a8.png)
+!['administrador de entidades '](./docs/a8.png)
+
+## creamos las vistas
+!['creamos las vistas'](./docs/a9.png)
+ 
+ 
+ ## configuramos urls vistas
+ !['configuramos en  pacientes->urls'](./docs/10.png)
+ !['configuramos en config -> urls'](./docs/11.png)
+
+
+ ## creamos  la carpeta templates
+ ![creamos  la carpeta templates](./docs/a12.png)
+
+ ## agregamos datos 
+ ![agregamos datos'](./docs/a13.png)
+
+ ## fron inicio
+ !['front inicio'](./docs/a16.png)
+
+ ## front doctores 
+ !['front doctores'](./docs/a14.png)
+
+## front pacientes 
+ !['front pacientes'](./docs/a15.png)

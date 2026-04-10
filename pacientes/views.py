@@ -9,3 +9,6 @@ def lista_pacientes(request):
 def lista_doctores(request):
     doctores = Doctor.objects.all()
     return render(request, 'pacientes/lista_doctores.html', {'doctores': doctores})
+
+def inicio(request):
+    return render(request, 'pacientes/inicio.html')
