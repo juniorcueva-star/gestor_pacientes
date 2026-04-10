@@ -28,3 +28,6 @@
 
 ## creamos modelos
 !['creamos modelos'](./docs/a7.png)
+
+## administrador de entidades 
+!['creamos modelos'](./docs/a8.png)
