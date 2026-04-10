@@ -1,0 +1,10 @@
+<h1>Lista de Doctores</h1>
+
+<ul>
+    {% for d in doctores %}
+        <li>
+            <strong>{{ d.nombre }}</strong> |
+            Especialidad: {{ d.especialidad }}
+        </li>
+    {% endfor %}
+</ul>

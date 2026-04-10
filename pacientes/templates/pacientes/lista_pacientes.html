@@ -1,0 +1,11 @@
+<h1>Lista de Pacientes</h1>
+
+<ul>
+    {% for p in pacientes %}
+        <li>
+            <strong>{{ p.nombre }}</strong> |
+            Tel: {{ p.telefono }} |
+            Doctor: {{ p.doctor.nombre }}
+        </li>
+    {% endfor %}
+</ul>
