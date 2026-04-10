@@ -1,4 +1,36 @@
-# JUNIOR CUEVA FABIAN 
+# AUTOR :JUNIOR CUEVA FABIAN
+
+## Descripción del proyecto
+
+Este proyecto es una aplicación web que permite gestionar pacientes y doctores. El sistema facilita el registro, visualización y relación entre pacientes y doctores
+
+## Tecnologías utilizadas
+Python--
+Django--
+SQLite--
+HTML--
+Git y GitHub--
+
+
+
+
+## Pasos para instalación y ejecución
+Crear el proyecto  gestor-pacientes
+cd gestor-pacientes
+Crear entorno virtual:
+python -m venv .venv
+Activar entorno virtual:
+.venv\Scripts\activate
+Instalar Django:
+pip install django
+Aplicar migraciones:
+python manage.py makemigrations
+python manage.py migrate
+Crear superusuario:
+python manage.py createsuperuser
+Ejecutar servidor:
+python manage.py runserver
+
 
 
 ## creacion del proyecto
